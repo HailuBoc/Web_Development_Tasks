@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API-Driven Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Task 27: Build a small API-driven project -->
+
+    <div class="container">
+        <header>
+            <h1>📝 Blog Post Viewer</h1>
+            <p>Fetch and display blog posts from JSONPlaceholder API</p>
+        </header>
+
+        <div class="controls">
+            <input type="number" id="userIdInput" placeholder="Enter User ID (1-10)" min="1" max="10" value="1">
+            <button onclick="fetchUserPosts()">Load Posts</button>
+            <button onclick="clearPosts()">Clear</button>
+        </div>
+
+        <div id="stats" class="stats" style="display: none;">
+            <div class="stat-item">
+                <h3 id="postCount">0</h3>
+                <p>Posts Loaded</p>
+            </div>
+            <div class="stat-item">
+                <h3 id="userName">-</h3>
+                <p>User</p>
+            </div>
+        </div>
+
+        <div id="message"></div>
+        <div id="postsContainer" class="posts-grid"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
