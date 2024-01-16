@@ -1,0 +1,55 @@
+/* Task 23: Event Listeners Styles */
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+button:active {
+    background-color: #1f618d;
+}
+
+.box {
+    background-color: #ecf0f1;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+    border: 2px solid #bdc3c7;
+}
+
+#output {
+    background-color: #d5f4e6;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 20px;
+    min-height: 50px;
+}
+
+.highlight {
+    background-color: #f39c12;
+    color: white;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #bdc3c7;
+    border-radius: 5px;
+}
