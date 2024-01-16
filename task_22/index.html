@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Manipulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Task 22: DOM Selection and Manipulation -->
+
+    <h1>DOM Manipulation Demo</h1>
+
+    <div class="box">
+        <h2 id="title">Welcome to DOM Manipulation</h2>
+        <p class="description">This is a paragraph with class "description"</p>
+    </div>
+
+    <div class="box">
+        <p>Another box with content</p>
+    </div>
+
+    <button onclick="selectById()">Select by ID</button>
+    <button onclick="selectByClass()">Select by Class</button>
+    <button onclick="selectByTag()">Select by Tag</button>
+    <button onclick="changeContent()">Change Content</button>
+    <button onclick="changeStyle()">Change Style</button>
+    <button onclick="addElement()">Add Element</button>
+
+    <div id="output"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
