@@ -1,0 +1,40 @@
+/* Task 8: Implement spacing and layout adjustments using the Box Model */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ecf0f1;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    margin: 20px auto;
+    padding: 30px;
+    border: 2px solid #3498db;
+    border-radius: 8px;
+    max-width: 600px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #3498db;
+}
+
+.box {
+    background-color: #e8f4f8;
+    margin: 15px 0;
+    padding: 20px;
+    border: 1px solid #3498db;
+    border-radius: 5px;
+}
+
+.box p {
+    margin: 10px 0;
+}
