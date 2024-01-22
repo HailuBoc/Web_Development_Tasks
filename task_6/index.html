@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible Form</title>
+</head>
+
+<body>
+    <!-- Task 6: Improve form usability and accessibility -->
+    <h1>Accessible Contact Form</h1>
+    <form>
+        <fieldset>
+            <legend>Contact Information</legend>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required aria-required="true" />
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required aria-required="true" />
+
+            <label for="subject">Subject:</label>
+            <input type="text" id="subject" name="subject" placeholder="Subject" />
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" placeholder="Your message here" required
+                aria-required="true"></textarea>
+
+            <button type="submit">Send Message</button>
+        </fieldset>
+    </form>
+</body>
+
+</html>
